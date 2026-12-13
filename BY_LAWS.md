@@ -242,7 +242,7 @@ The secretary shall ensure that completed votes and motions are recorded in the 
 
 Upon joining the Thunderbird Council, each Councilor, including the elected TBTC staff, shall sign an NDA with TBTC in order to access TBTC proprietary information. The Council discussions should primarily be considered privileged information that is not to be shared with the public. This is notwithstanding the “Community Updates” section, which describes how the community is kept updated of Council matters.
 
-As defined by the [Thunderbird Operational Rules Term Sheet](https://github.com/thundernest/council-docs/blob/main/TERM_SHEET.md), Council members shall have access to information related to the Thunderbird project, including to TBTC proprietary information, but will not have access to personal information of individual employees.
+As defined by the [Thunderbird Operational Rules Term Sheet](https://github.com/thunderbird/council-docs/blob/main/TERM_SHEET.md), Council members shall have access to information related to the Thunderbird project, including to TBTC proprietary information, but will not have access to personal information of individual employees.
 
 Council members must use official communication channels, such as their thunderbird.net email address, when performing Council activities. Thunderbird.net emails are only for use while a member is actively on the Council.
 
